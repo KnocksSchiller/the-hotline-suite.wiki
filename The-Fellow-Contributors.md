@@ -1,1 +1,10 @@
+# Contributors:
 - your name here :)
+
+Initial setup of the site, the repository, pipeline and hosting environment as well as most of the site's structure and technicalities by Knocks Schiller.
+
+# Fonts used:
+- *Retro Computer* by Petyka, 
+- *Justice* by Iconian Fonts, ,
+- *Winter Prime* by Khurasan and 
+- *Shogun's Clan* by Christopher Hansen
