@@ -38,13 +38,18 @@ You can try it out with the SSH variant too, I just prefer this one as I run int
 
 Once you cloned it, your folder should be filled with the project's files and sub-folders. Now open this folder in Visual Studio Code and create a terminal inside of it, there's a column named `Terminal` at the top of the application. 
 
-Now you're pretty much set for contributing to this project. To see if it worked correctly, type
+At last, you have to install the libraries that are necessary to run this project. Simply type
+```
+npm install
+```
+
+into the terminal. Now you're pretty much set for contributing to this project. To see if it works correctly, type
 
 ```
 npm run serve
 ```
 
-into the terminal. This builds a **local build** of the website, which you can check with the links the terminal provides. You can view it both on desktop and on phone, as long as they're connected to the same network (e.g. your Wi-Fi). You can stop the local build by clicking `Ctrl + C` in the terminal.
+into the terminal. This creates a **local build** of the website, which you can check with the links the terminal provides. You can view it both on desktop and on phone, as long as they're connected to the same network (e.g. your Wi-Fi). You can stop the local build by clicking `Ctrl + C` in the terminal.
 
 # The site's structure
 
