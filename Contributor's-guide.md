@@ -137,11 +137,12 @@ git push origin myBranch
 If it's your first time on this branch type in `git push --set-upstream origin myBranch`.
 
 Once the push was successful you can create a pull request. Here's a quick rundown on how it'll look like:
-(insert gif)
 
-Make sure the structure at the top is alway `dev <- yourBranch`. If the team sees any issues, we will comment on your request until it's resolved.
+![pull request preview with pending approval](https://i.imgur.com/5pOKqYo.gif)
 
-Once it's greenlit, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
+As you can see the pull request needs at least one person to approve of your changes, before it can be merged into the parent branch. Make sure the structure at the top is always `dev <- yourBranch`. If the team sees any issues, we will comment on your request until it's resolved.
+
+After that, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
 
 ## Please note!
 
