@@ -11,7 +11,6 @@ If you're completely new to coding, I advise you to install the following tools 
 The last one is my personal recommendation, but can be replaced with any IDE / text editors. There are plenty of guides and tutorials on the web on how to properly install each one of those tools. They should be pretty straightforward and do a much better job than me.
 
 Once you installed git to your system, make sure to configure it with
-
 ```
 git config --global user.name "your name"
 ```
@@ -22,11 +21,19 @@ and
 git config --global user.email “you@example.com”
 ```
 
-**on your terminal** (or cdm, powershell, cygwin, etc.). If your system's terminal acts up, consider installing a better one like Git Bash ~~or Git GUI for the desperate~~. I think it's worth mentioning to also make a GitHub account. GitLab accounts should work just as fine, but if you don't have either of them, make one on GitHub for the sake of convenience.
+**on your terminal** (or cdm, powershell, cygwin, etc.). If your system's terminal acts up, consider installing a better one like Git Bash ~~or Git GUI for the desperate~~.
+
+**Note:** You don't paste code snippets with `Ctrl + V`, but by clicking the `right mouse button` in the terminal instead.
+
+**To become a collaborator**, you have to make a GitHub account and send a message to the page's maintainer. Later, we'll invite you to the team, which will be sent by GitHub to your registered email address. You can already begin setting up the project during the wait and contribute, but you can only upload your work, once you're in the team.
 
 ## Setting up the project
 
 As mentioned in the readme, first you clone this project into your local environment. To do that, navigate to an empty folder (the more disk space it has, the better) and open your terminal in that direction OR navigate to said destination with the terminal using the `cd` command.
+
+Here's one example on how to do that in Windows 10 and Git Bash installed. There might be a different option available like `Open in Terminal` or Powershell, depending on the operating system you're using.
+
+![navigation to terminal on windows 10. Here with Git Bash](https://i.imgur.com/Wx3E327.gif)
 
 Once you're there you clone the project into the folder by typing:
 
@@ -36,9 +43,14 @@ git clone -b dev https://github.com/KnocksSchiller/the-hotline-suite.git
 
 You can try it out with the SSH variant too, I just prefer this one as I run into less issues with it.
 
-Once you cloned it, your folder should be filled with the project's files and sub-folders. Now open this folder in Visual Studio Code and create a terminal inside of it, there's a column named `Terminal` at the top of the application. 
+Once you cloned it, your folder should be filled with the project's files and sub-folders. Now open this folder in Visual Studio Code and create a terminal inside of it, there's a column named `Terminal` at the top of the application. To keep our environments as clean as possible, we want to create a branch of our own, to not interfere with other people's contributions. To do that, you go to your newly made terminal and type
 
-At last, you have to install the libraries that are necessary to run this project. Simply type
+```
+git checkout -b "dev-myBranch"
+```
+Consider replacing `myBranch` with your name, or at least something that's unique. You can check other branches with `git branch -a` if you're curious.
+
+At last, you have to install the libraries that are necessary to run this project at all. Simply type
 ```
 npm install
 ```
@@ -48,8 +60,7 @@ into the terminal. Now you're pretty much set for contributing to this project. 
 ```
 npm run serve
 ```
-
-into the terminal. This creates a **local build** of the website, which you can check with the links the terminal provides. You can view it both on desktop and on phone, as long as they're connected to the same network (e.g. your Wi-Fi). You can stop the local build by clicking `Ctrl + C` in the terminal.
+This creates a **local build** of the website, which you can check with the links the terminal provides. You can view it both on desktop and on phone, as long as they're connected to the same network (e.g. your Wi-Fi). You can stop the local build by pressing `Ctrl + C` in the terminal.
 
 # The site's structure
 
@@ -105,7 +116,9 @@ First, I suggest to test out the changes with
 npm run serve
 ```
 
-and check for any inconsistencies on the website. Once you're done checking, you can upload your changes to the repository. After that, you type
+and check for any inconsistencies on the website. Make sure to close the command after you're done by pressin `Ctrl + C`, otherwise you won't be able to make any further changes.
+
+Once you're done checking, you can upload your changes to the cloud by typing
 
 ```
 git add .
@@ -116,36 +129,27 @@ which puts all your changes to the **staging area**. You can check the status of
 git commit -m "my message"
 ```
 
-The message can be anything you want, but rule of thumb is to **always describe them as clearly as possible**, since it's our first reference to the commit itself. Once you made the commit, you can upload them via
+The message can be anything you want, but the rule of thumb is to **always describe them as clearly as possible** (though still brief), since it's our first reference to the commit itself. Once you made the commit, you can upload it with
 
 ```
-git push origin dev
+git push origin myBranch
 ```
+If it's your first time on this branch type in `git push --set-upstream origin myBranch`.
 
-Often `origin dev` wouldn't be necessary, but better safe than sorry. Once the push was successful there will be a pull request, which will be reviewed by the maintainer of this project. Once it's greenlit, the changes will be applied to the repository. Each push and merge triggers a pipeline, which uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
+Once the push was successful you can create a pull request. Here's a quick rundown on how it'll look like:
+(insert gif)
 
-## To consider!
+Make sure the structure at the top is alway `dev <- yourBranch`. If the team sees any issues, we will comment on your request until it's resolved.
 
-When working on a team, it is important to be up to date with the newest version of the project. To update your local environment type
+Once it's greenlit, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
 
-```
-git pull
-```
+## Please note!
 
-into the terminal. I always recommend doing that **before** you start making your own changes and **before** pushing your new features. Feel free to contact the maintainers should you run into any issues.
-
-Another thing you can do is making your own sub-branches within the `dev` branch. Think of it as a tree with several arms to reach out to. Type
-
-```
-git checkout -b myBranch
-```
-
-to create AND navigate to your new branch. You can use `git checkout dev` to navigate back to the parent branch.
-
-If you notice, that the `dev` branch has been updated, before you finished making your changes on **your** branch, you can update it with
+When working on a team, it is important to be up to date with the newest version of the project. Since you're most likely working on your own branch, type in
 
 ```
 git pull --rebase origin dev
 ```
+so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer. Feel free to contact the maintainer should you run into any issues.
 
 As always, feel free to ask for assistance by the maintainer(s) should you run into any problems.
