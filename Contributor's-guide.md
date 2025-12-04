@@ -119,7 +119,7 @@ When working on a team, it is important to be up to date with the newest version
 ```
 git pull --rebase origin dev
 ```
-so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer. Feel free to contact the maintainer should you run into any issues.
+so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer.
 
 As always, feel free to ask for assistance by the maintainer(s) should you run into any problems.
 
