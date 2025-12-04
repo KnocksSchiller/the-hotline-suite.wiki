@@ -2,6 +2,8 @@ This is the more thorough rundown on how to become a contributor of this project
 
 A simple setup for people familiar with GitHub and coding can be found on [this page's readme file](https://github.com/KnocksSchiller/the-hotline-suite?tab=readme-ov-file#for-contributers-or-those-interested).
 
+If you can't fully commit to the project, we have an [alternative for non-coders](https://github.com/KnocksSchiller/the-hotline-suite/wiki/Contributor's-guide#I-cant-code-to-save-my-life-surely-there-must-be-a-way-to-help), if the setup is too much for you.
+
 # I'm new to coding, where do I start?
 If you're completely new to coding, I advise you to install the following tools for a smooth working environment:
 - git
@@ -120,3 +122,8 @@ git pull --rebase origin dev
 so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer. Feel free to contact the maintainer should you run into any issues.
 
 As always, feel free to ask for assistance by the maintainer(s) should you run into any problems.
+
+# I can't code to save my life, surely there must be a way to help!
+If the whole setup of the project and the workflow with git is too much for you, feel free to contact us and make your suggestions. From there, we'll see if we can implement your idea(s) and will credit you accordingly for that. 
+
+Still, I recommend to become an active developer, since all the hard work has been done already, and all we need to do is fill out the placeholders.
