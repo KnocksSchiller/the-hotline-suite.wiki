@@ -108,9 +108,9 @@ Once the push was successful you can create a pull request. Here's a quick rundo
 
 ![pull request preview with pending approval](https://i.imgur.com/5pOKqYo.gif)
 
-As you can see the pull request needs at least one person to approve of your changes, before it can be merged into the parent branch. Make sure the structure at the top is always `dev <- yourBranch`. If the team sees any issues, we will comment on your request until it's resolved.
+As you can see the pull request needs at least one person to approve of your changes, before it can be merged into the parent branch. Make sure the structure at the top is always `dev <- yourBranch`. You can add a request at the top right corner and add one of the collaborators (ideally the maintainer). We will look into your changes and leave a comment, if there's an issue with your request, otherwise it should be pretty straightforward. Once it's approved either you or the maintainer can merge the changes into the `dev` branch. **Just make sure the request says** `rebase and merge` for the sake of convenience.
 
-After that, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
+Once it's merged, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to AWS. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
 
 ## Please note!
 
