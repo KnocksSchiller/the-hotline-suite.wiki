@@ -2,6 +2,8 @@ This is the more thorough rundown on how to become a contributor of this project
 
 A simple setup for people familiar with GitHub and coding can be found on [this page's readme file](https://github.com/KnocksSchiller/the-hotline-suite?tab=readme-ov-file#for-contributers-or-those-interested).
 
+If you can't fully commit to the project, we have an [alternative for non-coders](https://github.com/KnocksSchiller/the-hotline-suite/wiki/Contributor's-guide#I-cant-code-to-save-my-life-surely-there-must-be-a-way-to-help), if the setup is too much for you.
+
 # I'm new to coding, where do I start?
 If you're completely new to coding, I advise you to install the following tools for a smooth working environment:
 - git
@@ -106,9 +108,9 @@ Once the push was successful you can create a pull request. Here's a quick rundo
 
 ![pull request preview with pending approval](https://i.imgur.com/5pOKqYo.gif)
 
-As you can see the pull request needs at least one person to approve of your changes, before it can be merged into the parent branch. Make sure the structure at the top is always `dev <- yourBranch`. If the team sees any issues, we will comment on your request until it's resolved.
+As you can see the pull request needs at least one person to approve of your changes, before it can be merged into the parent branch. Make sure the structure at the top is always `dev <- yourBranch`. You can add a request at the top right corner and add one of the collaborators (ideally the maintainer). We will look into your changes and leave a comment, if there's an issue with your request, otherwise it should be pretty straightforward. Once it's approved either you or the maintainer can merge the changes into the `dev` branch. **Just make sure the request says** `rebase and merge` for the sake of convenience.
 
-After that, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to the hosting server. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
+Once it's merged, the changes will be applied to the dev branch, which triggers a pipeline, that uploads the changes to AWS. You can check the status of the dev environment at dev.the-hotline-suite.com, then perhaps at the-hotline-suite.com.
 
 ## Please note!
 
@@ -117,6 +119,11 @@ When working on a team, it is important to be up to date with the newest version
 ```
 git pull --rebase origin dev
 ```
-so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer. Feel free to contact the maintainer should you run into any issues.
+so that your branch is in the know of the parent branch's new features. I always recommend doing that **before** you start making your own changes and before pushing your new features, should your work take longer.
 
 As always, feel free to ask for assistance by the maintainer(s) should you run into any problems.
+
+# I can't code to save my life, surely there must be a way to help!
+If the whole setup of the project and the workflow with git is too much for you, feel free to contact us and make your suggestions. From there, we'll see if we can implement your idea(s) and will credit you accordingly for that. 
+
+Still, I recommend to become an active developer, since all the hard work has been done already, and all we need to do is fill out the placeholders.
