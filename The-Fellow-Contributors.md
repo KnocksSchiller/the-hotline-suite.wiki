@@ -1,5 +1,12 @@
 # Contributors:
-- your name here :)
+- Toxic Coffee
+- mostenire
+
+# Archivists:
+- YaroslavTV
+- Mr Orange
+- Origin
+- and others...
 
 Initial setup of the site, the repository, pipeline and hosting environment as well as most of the site's structure and technicalities by Knocks Schiller.
 
