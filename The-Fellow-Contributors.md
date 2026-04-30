@@ -4,8 +4,9 @@
 
 # Archivists:
 - YaroslavTV
-- Mr Orange
+- Mr. Orange
 - Origin
+- MothWisk
 - and others...
 
 Initial setup of the site, the repository, pipeline and hosting environment as well as most of the site's structure and technicalities by Knocks Schiller.
