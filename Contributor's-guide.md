@@ -126,4 +126,4 @@ As always, feel free to ask for assistance by the maintainer(s) should you run i
 # I can't code to save my life, surely there must be a way to help!
 If the whole setup of the project and the workflow with git is too much for you, feel free to contact us and make your suggestions. From there, we'll see if we can implement your idea(s) and will credit you accordingly for that. 
 
-Still, I recommend to become an active developer, since all the hard work has been done already, and all we need to do is fill out the placeholders.
+Still, I recommend to become an active developer, since all the hard work has been done already, and all that we do now is add more content.
