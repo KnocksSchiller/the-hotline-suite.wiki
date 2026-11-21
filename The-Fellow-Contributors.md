@@ -14,6 +14,7 @@ Initial setup of the site, the repository, pipeline and hosting environment as w
 
 # Fonts used:
 - *Retro Computer* by Petyka, 
-- *Justice* by Iconian Fonts, ,
-- *Winter Prime* by Khurasan and 
-- *Shogun's Clan* by Christopher Hansen
+- *Justice* by Iconian Fonts,
+- *Winter Prime* by Khurasan,
+- *Shogun's Clan* by Christopher Hansen,
+- *Atkinson-Hyperlegible-Bold* by Braille Institute of America, Inc.
