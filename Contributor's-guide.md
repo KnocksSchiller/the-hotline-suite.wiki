@@ -72,8 +72,6 @@ Those do not affect the site's status, as they're merely the version on your PC,
 
 ## What's there to contribute?
 
-While the foundation and management structure of the website have been solidified, the content of the site itself is relatively barebones. Simply put, the site needs plenty more text, pictures, graphics and entries both in `Lost & Found` and in `HLM-Likes`.
-
 You can find a more thorough rundown in our [ToDo list](https://github.com/KnocksSchiller/the-hotline-suite/wiki/ToDo-list)
 
 # So, I made some contributions, now what?
